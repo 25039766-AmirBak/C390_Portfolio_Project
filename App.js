@@ -39,7 +39,11 @@ const projects = [
         category: "Competitions",
         description: "An educational point-and-click adventure game to inform users of scams & how to avoid them",
         technologies: ["CSS", "JavaScript", "Express"],
-        image: "/images/phishing.png",
+        images: {
+            main: "/images/phishing.png",
+            overview: "/images/phishing1.png",
+            sec1: "/images/phishing2.png",
+            sec2: "/images/phishing3.png"},
         githubURL: null,
 
         overview: "This project aims to provide a fun, engaging way for youth to become informed & avoid becoming victims of scams in the future.",
@@ -59,7 +63,11 @@ const projects = [
         category: "Web Application",
         description: "An App to find people to conduct Skill Exchanges",
         technologies: ["JavaScript", "Express", "CSS", "SQL"],
-        image: "/images/skill.png",
+        images: {
+            main: "/images/skill.png",
+            overview: "/images/skill1.png",
+            sec1: "/images/skill2.png",
+            sec2: "/images/skill3.png"},
         githubURL: "https://github.com/25039766-AmirBak/C237_CA2_Project",
 
         overview: "A Web Application designed to make Skill Exchanges more convenient.",
@@ -79,7 +87,11 @@ const projects = [
         category: "Web Application",
         description: "An application for the planning of meal donation, inventory & delivery to registered needy families", 
         technologies: ["React", "Javascript", "CSS", "Docker", "Ansible", "Kubernetes"],
-        image: "/images/nightmare.png",
+        images: {
+            main: "/images/nightmare.png",
+            overview: "/images/nightmare1.png",
+            sec1: "/images/nightmare2.png",
+            sec2: "/images/nightmare3.png"},
         githubURL: "https://github.com/25039766-AmirBak/C270-DevOps-FinalProject",
 
         overview: "An application designed to help centralise the process of Food Donation & Delivery",
@@ -99,8 +111,11 @@ const projects = [
         category: "all",
         description: "This is a Work In Progress, Come Back Later",
         technologies: ["None, this is a Work In Progress"],
-        image: "/images/project4.jpg",
-
+        images: {
+            main: "/images/project4.png",
+            overview: "/images/project41.png",
+            sec1: "/images/project42.png",
+            sec2: "/images/project43.png"},
         overview: "A work in progress",
 
         role: "Designed and developed the portfolio website.",
@@ -117,6 +132,7 @@ const projects = [
 // ============PORTFOLIO OVERVIEW ROUTE===========
 
 app.get("/portfolio", (req, res) => {
+    
     res.render("portfolio", {
         activePage: "portfolio",
         projects: projects

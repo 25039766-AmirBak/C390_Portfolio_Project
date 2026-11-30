@@ -34,7 +34,7 @@
 
         <div class="project-detail-image">
             <img
-                src="<%= project.image %>"
+                src="<%= project.images.main %>"
                 alt="<%= project.title %>"
             >
         </div>
@@ -43,22 +43,34 @@
 
 
     <!-- PROJECT OVERVIEW -->
-    <section class="project-section">
-
+    <section class="project-content-section">
+     <div class="project-text">
         <h2>Project Overview</h2>
-
         <p><%= project.overview %></p>
+     </div>
 
+     <div class="project-image">
+        <img
+            src="<%= project.images.overview %>"
+            alt="<%= project.title %> overview"
+        >
+     </div>
     </section>
 
 
     <!-- MY ROLE -->
-    <section class="project-section">
-
+    <section class="project-content-section reverse">
+     <div class="project-text">
         <h2>My Role</h2>
-
         <p><%= project.role %></p>
+     </div>
 
+     <div class="project-image">
+        <img
+            src="<%= project.images.sec1 %>"
+            alt="<%= project.title %> project screenshot"
+        >
+     </div>
     </section>
 
 
@@ -73,13 +85,19 @@
 
 
     <!-- SOLUTION -->
-    <section class="project-section">
-
+    <section class="project-content-section">
+    <div class="project-text">
         <h2>My Approach & Solution</h2>
-
         <p><%= project.solution %></p>
+    </div>
 
-    </section>
+    <div class="project-image">
+        <img
+            src="<%= project.images.sec2 %>"
+            alt="<%= project.title %> solution screenshot"
+        >
+    </div>
+</section>
 
 
     <!-- TECHNOLOGIES -->

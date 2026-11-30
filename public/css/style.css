@@ -1,3 +1,5 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap');
+
 /* ================= GENERAL SETTINGS ================= */
 
 :root {
@@ -10,7 +12,7 @@
     --dark-text: #202333;
     --grey-text: #666666;
 
-    --heading-font: 'Space Grotesk', sans-serif;
+    --heading-font: 'Manrope', sans-serif;
     --body-font: 'Inter', sans-serif;
 }
 
@@ -65,12 +67,16 @@ a {
     justify-content: space-between;
 }
 
-.logo {
-    font-family: var(--heading-font);
-    font-size: 30px;
-    font-weight: 700;
-    color: var(--white);
-    letter-spacing: -2px;
+.logo img {
+    width: 55px;
+    height: 55px;
+    object-fit: contain;
+    display: block;
+}
+
+.logo a {
+    display: flex;
+    align-items: center;
 }
 
 .nav-links {
@@ -854,6 +860,65 @@ a {
         padding: 25px;
     }
 
+}
+
+/* Project detail image and text layout */
+.project-content-section {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 50px;
+    margin: 80px 0;
+}
+
+/* Reverse the layout */
+.project-content-section.reverse {
+    flex-direction: row-reverse;
+}
+
+/* Text container */
+.project-text {
+    flex: 1;
+}
+
+.project-text h2 {
+    font-size: 28px;
+    margin-bottom: 20px;
+    color: #040273;
+}
+
+.project-text p {
+    line-height: 1.8;
+    color: #444;
+}
+
+/* Image container */
+.project-image {
+    flex: 1;
+}
+
+.project-image img {
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+    border-radius: 16px;
+}
+
+/* Responsive layout */
+@media (max-width: 768px) {
+    .project-content-section,
+    .project-content-section.reverse {
+        flex-direction: column;
+        gap: 25px;
+    }
+
+    .project-image {
+        width: 100%;
+    }
+
+    .project-image img {
+        height: 250px;
+    }
 }
 
 /* CONTACT PAGE */
