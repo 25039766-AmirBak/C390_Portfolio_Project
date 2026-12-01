@@ -89,9 +89,9 @@ const projects = [
         technologies: ["React", "Javascript", "CSS", "Docker", "Ansible", "Kubernetes"],
         images: {
             main: "/images/nightmare.png",
-            overview: "/images/nightmare1.png",
-            sec1: "/images/nightmare2.png",
-            sec2: "/images/nightmare3.png"},
+            overview: null,
+            sec1: null,
+            sec2: null},
         githubURL: "https://github.com/25039766-AmirBak/C270-DevOps-FinalProject",
 
         overview: "An application designed to help centralise the process of Food Donation & Delivery",
@@ -107,25 +107,33 @@ const projects = [
 
     {
         slug: "WIP",
-        title: "Work In Progress",
-        category: "all",
-        description: "This is a Work In Progress, Come Back Later",
-        technologies: ["None, this is a Work In Progress"],
+        title: "Portfolio Website",
+        category: "Web Application",
+        description: "A personal portfolio showcasing projects, skills and certificates.",
+        technologies: ["Node.js", "Express", "EJS", "CSS", "JavaScript"],
         images: {
-            main: "/images/project4.png",
-            overview: "/images/project41.png",
-            sec1: "/images/project42.png",
-            sec2: "/images/project43.png"},
-        overview: "A work in progress",
+            main: null,
+            overview: null,
+            sec1: null,
+            sec2: null},
+        overview: "A responsive personal website that brings together project work, skills and certifications.",
 
-        role: "Designed and developed the portfolio website.",
+        role: "Designed and developed the site, including reusable EJS templates, project data and responsive styling.",
 
-        problem: "<!-- Explain why you decided to create this portfolio. -->",
+        problem: "I wanted a clear place to present my work, experience and learning journey.",
 
-        solution: "<!-- Describe the website's pages and functionality. -->",
+        solution: "Built a portfolio with category filters, reusable page templates and detailed project pages.",
 
-        learning: "<!-- Describe what you learned while building this website. -->"
+        learning: "This project helped me bring together front-end styling, server-rendered templates and dynamic project data."
     }
+];
+
+const projectCategories = [
+    { value: "Web Application", label: "Web Apps" },
+    { value: "Competitions", label: "Competitions" },
+    { value: "Mobile Apps", label: "Mobile Apps" },
+    { value: "UI/UX Design", label: "UI/UX Design" },
+    { value: "Artificial Intelligence (AI)", label: "Artificial Intelligence (AI)" }
 ];
 
 
@@ -135,7 +143,8 @@ app.get("/portfolio", (req, res) => {
     
     res.render("portfolio", {
         activePage: "portfolio",
-        projects: projects
+        projects: projects,
+        categories: projectCategories
     });
 });
 

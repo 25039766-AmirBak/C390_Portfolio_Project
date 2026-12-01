@@ -19,7 +19,7 @@
 
             <p><%= project.description %></p>
 
-            <% if (project.githubUrl) { %>
+            <% if (project.githubURL) { %>
               <a 
                href="<%= project.githubURL %>" 
                class="github-link"
@@ -32,11 +32,15 @@
 
         </div>
 
-        <div class="project-detail-image">
+        <div class="project-detail-image <%= project.images.main ? '' : 'image-unavailable' %>">
+            <% if (project.images.main) { %>
             <img
                 src="<%= project.images.main %>"
-                alt="<%= project.title %>"
+                alt="<%= project.title %> project screenshot"
+                decoding="async"
             >
+            <% } %>
+            <span class="image-fallback">Project preview coming soon</span>
         </div>
 
     </section>
@@ -49,11 +53,16 @@
         <p><%= project.overview %></p>
      </div>
 
-     <div class="project-image">
+     <div class="project-image <%= project.images.overview ? '' : 'image-unavailable' %>">
+        <% if (project.images.overview) { %>
         <img
             src="<%= project.images.overview %>"
             alt="<%= project.title %> overview"
+            loading="lazy"
+            decoding="async"
         >
+        <% } %>
+        <span class="image-fallback">Project preview coming soon</span>
      </div>
     </section>
 
@@ -65,11 +74,16 @@
         <p><%= project.role %></p>
      </div>
 
-     <div class="project-image">
+     <div class="project-image <%= project.images.sec1 ? '' : 'image-unavailable' %>">
+        <% if (project.images.sec1) { %>
         <img
             src="<%= project.images.sec1 %>"
             alt="<%= project.title %> project screenshot"
+            loading="lazy"
+            decoding="async"
         >
+        <% } %>
+        <span class="image-fallback">Project preview coming soon</span>
      </div>
     </section>
 
@@ -91,11 +105,16 @@
         <p><%= project.solution %></p>
     </div>
 
-    <div class="project-image">
+    <div class="project-image <%= project.images.sec2 ? '' : 'image-unavailable' %>">
+        <% if (project.images.sec2) { %>
         <img
             src="<%= project.images.sec2 %>"
             alt="<%= project.title %> solution screenshot"
+            loading="lazy"
+            decoding="async"
         >
+        <% } %>
+        <span class="image-fallback">Project preview coming soon</span>
     </div>
 </section>
 

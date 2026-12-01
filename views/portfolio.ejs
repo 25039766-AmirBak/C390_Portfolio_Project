@@ -19,44 +19,48 @@
     <!-- PROJECT FILTERS -->
     <section class="portfolio-projects">
 
-        <div class="project-filters">
-            <button class="filter-btn active" data-category="all">
+        <div class="project-filters" role="group" aria-label="Filter projects by category">
+            <button class="filter-btn active" data-category="all" aria-pressed="true">
                 All
             </button>
 
-            <button class="filter-btn" data-category="Web Application">
-                Web Apps
-            </button>
-
-            <button class="filter-btn" data-category="Mobile">
-                Mobile Apps
-            </button>
-
-            <button class="filter-btn" data-category="Competitions">
-                Competitions
-            </button>
+            <% categories.forEach(category => { %>
+                <button
+                    class="filter-btn"
+                    data-category="<%= category.value %>"
+                    aria-pressed="false"
+                >
+                    <%= category.label %>
+                </button>
+            <% }) %>
         </div>
 
+        <p class="filter-status" aria-live="polite" aria-atomic="true"></p>
 
         <!-- PROJECT CARDS -->
-        <div class="projects-grid">
+        <div class="projects-grid" id="project-grid">
 
             <% projects.forEach(project => { %>
 
-                <div class="project-card"
+                <article class="project-card"
                      data-category="<%= project.category %>">
 
-                    <div class="project-image">
+                    <div class="project-image <%= project.images.main ? '' : 'image-unavailable' %>">
+                        <% if (project.images.main) { %>
                         <img
                             src="<%= project.images.main %>"
-                            alt="<%= project.title %>"
+                            alt="<%= project.title %> project screenshot"
+                            loading="lazy"
+                            decoding="async"
                         >
+                        <% } %>
+                        <span class="image-fallback">Project preview coming soon</span>
                     </div>
 
                     <div class="project-info">
 
                         <span class="project-category">
-                            <%= project.categoryLabel %>
+                            <%= project.categoryLabel || project.category %>
                         </span>
 
                         <h2><%= project.title %></h2>
@@ -74,7 +78,7 @@
                         </a>
 
                     </div>
-                </div>
+                </article>
 
             <% }) %>
 
