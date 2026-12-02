@@ -141,7 +141,7 @@ const projects = [
         title: "Amir's Portfolio Website",
         category: "Web Apps",
         description: "A personal portfolio website to showcase my projects, skills & experience",
-        technologies: ["JavaScript", "EJS", "HTML", "CSS", "Render"],
+        technologies: ["JavaScript", "EJS", "HTML", "CSS"],
         images: {
             main: "/images/portfolio-dev/portfolio.png",
             overview: "/images/portfolio-dev/portfolio1.png",
@@ -154,6 +154,31 @@ const projects = [
         overview: "A personal portfolio website to showcase my projects, skills & experience & experiment with new web development techniques. to wow users.",
 
         role: "Website is designed & developed by me using mainly EJS, with the help of my mentor for feedback & guidance & AI-assistance for design & layout ideas. I hosted the website on Render",
+
+        problem: "With the coming internship period, I need a centralised place to showcase my projects, skills & experience. It is also an opportunity to showcase my skills in UI/UX Design & creativity",
+
+        solution: "I prioritised making the website simple to navigate & visually appealing, clear categories for projects, clear images of my projects, certificates & achievements.For the first time, I used slugs to create individual project pages with consistent layouts & keyframes to make the website more dynamic & visually appealing. ",
+
+        learning: "I learned of various things beyond my coursework, such as slugs for consistent page layouts & adding in animations to liven up the website. I aimed to ensure that any user visiting the website could easily find information about me and get their curiosity piqued by the design of the website."
+    },
+    {
+        slug: "anime-tracker",
+        title: "Anime Time Management Tracker",
+        category: "Web Apps",
+        description: "A simple web application to track the number of hours a user has queued for watching anime",
+        technologies: ["JavaScript", "EJS", "HTML", "CSS"],
+        images: {
+            main: "/images/anime-tracker/anime.png",
+            overview: "/images/anime-tracker/anime1.png",
+            sec1: "/images/anime-tracker/anime2.png",
+            sec2: "/images/anime-tracker/anime3.png"},
+        githubURL: "https://github.com/25039766-AmirBak/Anime_Tracker_Time_Management_Project",
+        websiteURL:  "https://anime-tracker-time-management-project.onrender.com/",
+        demoVideoURL: null,
+
+        overview: "A simple web application to track the number of hours a user has queued for watching anime",
+
+        role: "Application is designed & developed by me using mainly EJS, with the help of my mentor for feedback & guidance & AI-assistance for design & layout ideas. I hosted the application on Render",
 
         problem: "With the coming internship period, I need a centralised place to showcase my projects, skills & experience. It is also an opportunity to showcase my skills in UI/UX Design & creativity",
 
