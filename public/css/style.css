@@ -24,11 +24,31 @@ html {
 }
 
 body {
+    position: relative;
+    isolation: isolate;
     background: var(--page);
     color: var(--ink);
     font-family: var(--body-font);
     line-height: 1.7;
     -webkit-font-smoothing: antialiased;
+}
+
+body::before {
+    position: fixed;
+    z-index: -1;
+    inset: -24px;
+    background-image: radial-gradient(circle, rgba(4, 2, 115, 0.12) 1px, transparent 1.25px);
+    background-size: 24px 24px;
+    content: "";
+    opacity: 0.45;
+    pointer-events: none;
+    animation: dot-pattern-drift 40s linear infinite;
+}
+
+@keyframes dot-pattern-drift {
+    to {
+        transform: translate3d(24px, 24px, 0);
+    }
 }
 
 img {
@@ -93,8 +113,8 @@ textarea:focus-visible {
 }
 
 .logo img {
-    width: 48px;
-    height: 48px;
+    width: 75px;
+    height: 75px;
     object-fit: contain;
 }
 
@@ -1224,6 +1244,11 @@ textarea:focus-visible {
     .nav-container {
         width: min(100% - 36px, 1160px);
         min-height: 68px;
+    }
+
+    .logo img {
+        width: 56px;
+        height: 56px;
     }
 
     .menu-toggle {

@@ -40,10 +40,10 @@ const projects = [
         description: "An educational point-and-click adventure game to inform users of scams & how to avoid them",
         technologies: ["CSS", "JavaScript", "Express"],
         images: {
-            main: "/images/phishing.png",
-            overview: "/images/phishing1.png",
-            sec1: "/images/phishing2.png",
-            sec2: "/images/phishing3.png"},
+            main: "/images/brainhack/phishing.png",
+            overview: "/images/brainhack/phishing1.png",
+            sec1: "/images/brainhack/phishing2.png",
+            sec2: "/images/brainhack/phishing3.png"},
         githubURL: null,
 
         overview: "This project aims to provide a fun, engaging way for youth to become informed & avoid becoming victims of scams in the future.",
@@ -64,10 +64,10 @@ const projects = [
         description: "An App to find people to conduct Skill Exchanges",
         technologies: ["JavaScript", "Express", "CSS", "SQL"],
         images: {
-            main: "/images/skill.png",
-            overview: "/images/skill1.png",
-            sec1: "/images/skill2.png",
-            sec2: "/images/skill3.png"},
+            main: "/images/software-app/skill.png",
+            overview: "/images/software-app/skill1.png",
+            sec1: "/images/software-app/skill2.png",
+            sec2: "/images/software-app/skill3.png"},
         githubURL: "https://github.com/25039766-AmirBak/C237_CA2_Project",
 
         overview: "A Web Application designed to make Skill Exchanges more convenient.",
@@ -88,10 +88,10 @@ const projects = [
         description: "An application for the planning of meal donation, inventory & delivery to registered needy families", 
         technologies: ["React", "Javascript", "CSS", "Docker", "Ansible", "Kubernetes"],
         images: {
-            main: "/images/nightmare.png",
-            overview: null,
-            sec1: null,
-            sec2: null},
+            main: "/images/devops-nightmare/nightmare.png",
+            overview: "/images/devops-nightmare/nightmare1.png",
+            sec1: "/images/devops-nightmare/nightmare2.png",
+            sec2: "/images/devops-nightmare/nightmare3.png"},
         githubURL: "https://github.com/25039766-AmirBak/C270-DevOps-FinalProject",
 
         overview: "An application designed to help centralise the process of Food Donation & Delivery",
@@ -106,25 +106,27 @@ const projects = [
     },
 
     {
-        slug: "WIP",
-        title: "Portfolio Website",
-        category: "Web Application",
-        description: "A personal portfolio showcasing projects, skills and certificates.",
-        technologies: ["Node.js", "Express", "EJS", "CSS", "JavaScript"],
+        slug: "ai-essentials",
+        title: "NewsLens Analyser",
+        category: "Artificial Intelligence (AI)",
+        description: "An AI chatbot to analyze & compare 1 or more news articles, providing a summary of key points, tone & bias analysis, as well as a comparison of the articles' perspectives.",
+        technologies: ["BotPress", "n8n", "Github Pages", "HTML", "CSS"],
         images: {
             main: null,
             overview: null,
             sec1: null,
             sec2: null},
-        overview: "A responsive personal website that brings together project work, skills and certifications.",
+        githubURL: "https://github.com/25034408-Steffi/C240_FA_Bot",
 
-        role: "Designed and developed the site, including reusable EJS templates, project data and responsive styling.",
+        overview: "An AI chatbot that analyses submitted news URLs, providing a summary of key points, comparing points between articles & scans for potential bias in the prvided articles.",
 
-        problem: "I wanted a clear place to present my work, experience and learning journey.",
+        role: "Designed & developed the website to guide & link users to the AI chatbot, as well as hosting it using Github Pages. Since there were 3 people working on the workflow already, my role there amounted to testing & providing feedback on how it could be improved, for example I suggested to collect user feedback & set options for one source or muttiple sources.",
 
-        solution: "Built a portfolio with category filters, reusable page templates and detailed project pages.",
+        problem: "Secondary & Tertiary School students often find it time-consuming to read through multiple news articles to find the key points, compare them & check for bias. We wanted to create a tool that would help students do this more efficiently.",
 
-        learning: "This project helped me bring together front-end styling, server-rendered templates and dynamic project data."
+        solution: "An AI chatbot that can help analyse multiple news article URLs, & provide a summary of key points, tone/bias analysis, & compare points between articles. Helping students save time in thei research.",
+
+        learning: "I put into practice skills I learned during my AI Essentials course, learning to explain the workflow and how to improve upon the workflow, adding more features, as well as learning how to use Github Pages to host a website."
     }
 ];
 
