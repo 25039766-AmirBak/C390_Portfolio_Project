@@ -6,13 +6,7 @@ document.addEventListener("DOMContentLoaded", () => {
         window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
     if (!prefersReducedMotion && "IntersectionObserver" in window) {
-        const revealSections = document.querySelectorAll(
-            "main > section:not(.hero), " +
-            "main > .about-page > section, " +
-            "main > .portfolio-page > section, " +
-            "main > .contact-page > section, " +
-            "main > .project-detail-page > section"
-        );
+        const revealSections = document.querySelectorAll("main > section:not(.hero)");
         const sectionObserver = new IntersectionObserver((entries, observer) => {
             entries.forEach(entry => {
                 if (entry.isIntersecting) {

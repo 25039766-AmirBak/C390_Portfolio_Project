@@ -45,6 +45,8 @@ const projects = [
             sec1: "/images/brainhack/phishing2.png",
             sec2: "/images/brainhack/phishing3.png"},
         githubURL: null,
+        websiteURL: null,
+        demoVideoURL: null,
 
         overview: "This project aims to provide a fun, engaging way for youth to become informed & avoid becoming victims of scams in the future.",
 
@@ -69,6 +71,8 @@ const projects = [
             sec1: "/images/software-app/skill2.png",
             sec2: "/images/software-app/skill3.png"},
         githubURL: "https://github.com/25039766-AmirBak/C237_CA2_Project",
+        websiteURL: null,
+        demoVideoURL: null,
 
         overview: "A Web Application designed to make Skill Exchanges more convenient.",
 
@@ -93,6 +97,8 @@ const projects = [
             sec1: "/images/devops-nightmare/nightmare2.png",
             sec2: "/images/devops-nightmare/nightmare3.png"},
         githubURL: "https://github.com/25039766-AmirBak/C270-DevOps-FinalProject",
+        websiteURL: null,
+        demoVideoURL: null,
 
         overview: "An application designed to help centralise the process of Food Donation & Delivery",
 
@@ -112,19 +118,46 @@ const projects = [
         description: "An AI chatbot to analyze & compare 1 or more news articles, providing a summary of key points, tone & bias analysis, as well as a comparison of the articles' perspectives.",
         technologies: ["BotPress", "n8n", "Github Pages", "HTML", "CSS"],
         images: {
-            main: null,
-            overview: null,
-            sec1: null,
-            sec2: null},
+            main: "/images/ai-essentials/ai.png",
+            overview: "/images/ai-essentials/ai1.png",
+            sec1: "/images/ai-essentials/ai2.png",
+            sec2: "/images/ai-essentials/ai3.png"},
         githubURL: "https://github.com/25034408-Steffi/C240_FA_Bot",
+        websiteURL:  "https://25039766-amirbak.github.io/C240_FA_Bot/",
+        demoVideoURL: "https://www.youtube.com/watch?v=osJd1-CXBhU",
 
         overview: "An AI chatbot that analyses submitted news URLs, providing a summary of key points, comparing points between articles & scans for potential bias in the prvided articles.",
 
-        role: "Designed & developed the website to guide & link users to the AI chatbot, as well as hosting it using Github Pages. Since there were 3 people working on the workflow already, my role there amounted to testing & providing feedback on how it could be improved, for example I suggested to collect user feedback & set options for one source or muttiple sources.",
+        role: "Designed & developed the website to guide & link users to the AI chatbot, as well as hosting it using Github Pages. Since there were 3 people working on the workflow already, my role there amounted to testing & providing feedback on how it could be improved, for example I suggested to collect user feedback & set options for one source or multiple sources.",
 
         problem: "Secondary & Tertiary School students often find it time-consuming to read through multiple news articles to find the key points, compare them & check for bias. We wanted to create a tool that would help students do this more efficiently.",
 
-        solution: "An AI chatbot that can help analyse multiple news article URLs, & provide a summary of key points, tone/bias analysis, & compare points between articles. Helping students save time in thei research.",
+        solution: "An AI chatbot that can help analyse multiple news article URLs, & provide a summary of key points, tone/bias analysis, & compare points between articles. Helping students save time in their research. We even included a method to use t through a Telegram bot and even to submit feedback, which will be stored on an Excel file and trigger an email notification.",
+
+        learning: "I put into practice skills I learned during my AI Essentials course, learning to explain the workflow and how to improve upon the workflow, adding more features, as well as learning how to use Github Pages to host a website."
+    },
+    {
+        slug: "portfolio-website",
+        title: "Amir's Portfolio Website",
+        category: "Web Apps",
+        description: "A personal portfolio website to showcase my projects, skills & experience",
+        technologies: ["JavaScript", "EJS", "HTML", "CSS", "Render"],
+        images: {
+            main: "/images/ai-essentials/ai.png",
+            overview: "/images/ai-essentials/ai1.png",
+            sec1: "/images/ai-essentials/ai2.png",
+            sec2: "/images/ai-essentials/ai3.png"},
+        githubURL: "https://github.com/25034408-Steffi/C240_FA_Bot",
+        websiteURL:  "https://25039766-amirbak.github.io/C240_FA_Bot/",
+        demoVideoURL: "https://www.youtube.com/watch?v=osJd1-CXBhU",
+
+        overview: "An AI chatbot that analyses submitted news URLs, providing a summary of key points, comparing points between articles & scans for potential bias in the prvided articles.",
+
+        role: "Designed & developed the website to guide & link users to the AI chatbot, as well as hosting it using Github Pages. Since there were 3 people working on the workflow already, my role there amounted to testing & providing feedback on how it could be improved, for example I suggested to collect user feedback & set options for one source or multiple sources.",
+
+        problem: "Secondary & Tertiary School students often find it time-consuming to read through multiple news articles to find the key points, compare them & check for bias. We wanted to create a tool that would help students do this more efficiently.",
+
+        solution: "An AI chatbot that can help analyse multiple news article URLs, & provide a summary of key points, tone/bias analysis, & compare points between articles. Helping students save time in their research. We even included a method to use t through a Telegram bot and even to submit feedback, which will be stored on an Excel file and trigger an email notification.",
 
         learning: "I put into practice skills I learned during my AI Essentials course, learning to explain the workflow and how to improve upon the workflow, adding more features, as well as learning how to use Github Pages to host a website."
     }

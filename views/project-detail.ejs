@@ -30,6 +30,28 @@
               </a>
             <% } %>
 
+            <% if (project.websiteURL) { %>
+              <a
+               href="<%= project.websiteURL %>"
+               class="github-link"
+               target="_blank"
+               rel="noopener noreferrer"
+              >
+              Visit Website →
+              </a>
+            <% } %>
+
+            <% if (project.demoVideoURL) { %>
+              <a
+               href="<%= project.demoVideoURL %>"
+               class="github-link"
+               target="_blank"
+               rel="noopener noreferrer"
+              >
+              Watch Demo Video →
+              </a>
+            <% } %>
+
         </div>
 
         <div class="project-detail-image <%= project.images.main ? '' : 'image-unavailable' %>">
