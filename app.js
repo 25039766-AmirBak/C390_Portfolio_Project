@@ -132,34 +132,34 @@ const projects = [
 
         problem: "Secondary & Tertiary School students often find it time-consuming to read through multiple news articles to find the key points, compare them & check for bias. We wanted to create a tool that would help students do this more efficiently.",
 
-        solution: "An AI chatbot that can help analyse multiple news article URLs, & provide a summary of key points, tone/bias analysis, & compare points between articles. Helping students save time in their research. We even included a method to use t through a Telegram bot and even to submit feedback, which will be stored on an Excel file and trigger an email notification.",
+        solution: "An AI chatbot that can help analyse multiple news article URLs, & provide a summary of key points, tone/bias analysis, & compare points between articles. Helping students save time in their research. We even included a method to use to through a Telegram bot and even to submit feedback, which will be stored on an Excel file and trigger an email notification.",
 
         learning: "I put into practice skills I learned during my AI Essentials course, learning to explain the workflow and how to improve upon the workflow, adding more features, as well as learning how to use Github Pages to host a website."
     },
     {
-        slug: "portfolio-website",
+        slug: "portfolio-dev",
         title: "Amir's Portfolio Website",
         category: "Web Apps",
         description: "A personal portfolio website to showcase my projects, skills & experience",
         technologies: ["JavaScript", "EJS", "HTML", "CSS", "Render"],
         images: {
-            main: "/images/ai-essentials/ai.png",
-            overview: "/images/ai-essentials/ai1.png",
-            sec1: "/images/ai-essentials/ai2.png",
-            sec2: "/images/ai-essentials/ai3.png"},
-        githubURL: "https://github.com/25034408-Steffi/C240_FA_Bot",
-        websiteURL:  "https://25039766-amirbak.github.io/C240_FA_Bot/",
-        demoVideoURL: "https://www.youtube.com/watch?v=osJd1-CXBhU",
+            main: "/images/portfolio-dev/portfolio.png",
+            overview: "/images/portfolio-dev/portfolio1.png",
+            sec1: "/images/portfolio-dev/portfolio2.png",
+            sec2: "/images/portfolio-dev/portfolio3.png"},
+        githubURL: "https://github.com/25039766-AmirBak/C390_Portfolio_Project",
+        websiteURL:  "https://c390-portfolio-project-1.onrender.com/",
+        demoVideoURL: null,
 
-        overview: "An AI chatbot that analyses submitted news URLs, providing a summary of key points, comparing points between articles & scans for potential bias in the prvided articles.",
+        overview: "A personal portfolio website to showcase my projects, skills & experience & experiment with new web development techniques. to wow users.",
 
-        role: "Designed & developed the website to guide & link users to the AI chatbot, as well as hosting it using Github Pages. Since there were 3 people working on the workflow already, my role there amounted to testing & providing feedback on how it could be improved, for example I suggested to collect user feedback & set options for one source or multiple sources.",
+        role: "Website is designed & developed by me using mainly EJS, with the help of my mentor for feedback & guidance & AI-assistance for design & layout ideas. I hosted the website on Render",
 
-        problem: "Secondary & Tertiary School students often find it time-consuming to read through multiple news articles to find the key points, compare them & check for bias. We wanted to create a tool that would help students do this more efficiently.",
+        problem: "With the coming internship period, I need a centralised place to showcase my projects, skills & experience. It is also an opportunity to showcase my skills in UI/UX Design & creativity",
 
-        solution: "An AI chatbot that can help analyse multiple news article URLs, & provide a summary of key points, tone/bias analysis, & compare points between articles. Helping students save time in their research. We even included a method to use t through a Telegram bot and even to submit feedback, which will be stored on an Excel file and trigger an email notification.",
+        solution: "I prioritised making the website simple to navigate & visually appealing, clear categories for projects, clear images of my projects, certificates & achievements.For the first time, I used slugs to create individual project pages with consistent layouts & keyframes to make the website more dynamic & visually appealing. ",
 
-        learning: "I put into practice skills I learned during my AI Essentials course, learning to explain the workflow and how to improve upon the workflow, adding more features, as well as learning how to use Github Pages to host a website."
+        learning: "I learned of various things beyond my coursework, such as slugs for consistent page layouts & adding in animations to liven up the website. I aimed to ensure that any user visiting the website could easily find information about me and get their curiosity piqued by the design of the website."
     }
 ];
 
