@@ -3,3 +3,5 @@ Sections: fade and slide up as they enter the viewport.
 Project filters: a brief crossfade and slight rise when categories change.
 Project cards and images: cards lift with a shadow on hover; screenshots zoom subtly.
 Buttons: smooth hover transitions.
+
+Link: https://c390-portfolio-project-1.onrender.com/

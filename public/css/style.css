@@ -42,7 +42,7 @@ body::before {
     content: "";
     opacity: 0.45;
     pointer-events: none;
-    animation: dot-pattern-drift 40s linear infinite;
+    animation: dot-pattern-drift 5s linear infinite;
 }
 
 @keyframes dot-pattern-drift {
