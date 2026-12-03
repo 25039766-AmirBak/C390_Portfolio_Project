@@ -139,7 +139,7 @@ const projects = [
     {
         slug: "portfolio-dev",
         title: "Amir's Portfolio Website",
-        category: "Web Apps",
+        category: "Web Application",
         description: "A personal portfolio website to showcase my projects, skills & experience",
         technologies: ["JavaScript", "EJS", "HTML", "CSS"],
         images: {
@@ -164,7 +164,7 @@ const projects = [
     {
         slug: "anime-tracker",
         title: "Anime Time Management Tracker",
-        category: "Web Apps",
+        category: "Web Application",
         description: "A simple web application to track the number of hours a user has queued for watching anime",
         technologies: ["JavaScript", "EJS", "HTML", "CSS"],
         images: {
@@ -189,7 +189,7 @@ const projects = [
 ];
 
 const projectCategories = [
-    { value: "Web Application", label: "Web Apps" },
+    { value: "Web Application", label: "Web Applications" },
     { value: "Competitions", label: "Competitions" },
     { value: "Mobile Apps", label: "Mobile Apps" },
     { value: "UI/UX Design", label: "UI/UX Design" },
