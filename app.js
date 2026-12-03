@@ -176,15 +176,15 @@ const projects = [
         websiteURL:  "https://anime-tracker-time-management-project.onrender.com/",
         demoVideoURL: null,
 
-        overview: "A simple web application to track the number of hours a user has queued for watching anime",
+        overview: "A simple web application to track the number of hours a user has queued for watching anime & aiding them in planning & balancing their time between anime & work.",
 
-        role: "Application is designed & developed by me using mainly EJS, with the help of my mentor for feedback & guidance & AI-assistance for design & layout ideas. I hosted the application on Render",
+        role: "Application was developed by me combining the Pomodoro App from a coursework assignment with my CA1 project as they both were focused on time management. My CA1 project was a simple CRUD application using EJS, which I combined with the Pomodoro App created in an exercise to properly prompt Github Copilot to plan & create an app.",
 
-        problem: "With the coming internship period, I need a centralised place to showcase my projects, skills & experience. It is also an opportunity to showcase my skills in UI/UX Design & creativity",
+        problem: "Students often find it difficult to sustain work-life balance, especially for a time-consuming hobby like watching anime. They could use a simple to use application to better plan their time.",
 
-        solution: "I prioritised making the website simple to navigate & visually appealing, clear categories for projects, clear images of my projects, certificates & achievements.For the first time, I used slugs to create individual project pages with consistent layouts & keyframes to make the website more dynamic & visually appealing. ",
+        solution: "I wanted to create a simple web application to help students track the number of hours they have queued for watching anime per week, and help them plan their time better. The Pomodoro page is a bonus to help them time their work sessions and breaks, to help them focus on their work.",
 
-        learning: "I learned of various things beyond my coursework, such as slugs for consistent page layouts & adding in animations to liven up the website. I aimed to ensure that any user visiting the website could easily find information about me and get their curiosity piqued by the design of the website."
+        learning: "This was among my first application using EJS so there is limited functionality to it, but it was fun conceptualising the idea of combining 2 different projects I have created taht cover similar themes, & bringing it to life."
     }
 ];
 
